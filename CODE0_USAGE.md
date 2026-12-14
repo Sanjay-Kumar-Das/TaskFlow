@@ -1,54 +1,42 @@
-# Code0 Usage Documentation – TaskFlow
+# Code0 AI Development Experience
 
-## 1. Overview
+During the development of TaskFlow, I used the Code0 VS Code extension to assist with understanding, implementing, reviewing, and debugging different parts of the application.
 
-Code0 was used as an AI-assisted development tool during the development and review of TaskFlow.
+## Activity 1: Project Structure and Architecture
 
-The purpose of using Code0 was to support development, inspect implementation quality, identify potential issues and improve understanding of the codebase.
+- **Task:** Used Code0 to understand and review the MERN project structure.
+- **How Code0 helped:** Assisted in understanding the separation between frontend, backend, routes, controllers, models, and configuration.
+- **Independent verification:** Reviewed the generated structure and checked that frontend and backend responsibilities were separated correctly.
+- **Outcome:** Established a maintainable project architecture.
 
-## 2. Development Activities
+## Activity 2: Backend API Development
 
-Document only activities that were actually performed.
+- **Task:** Used Code0 while developing Express.js REST APIs.
+- **How Code0 helped:** Assisted with route and controller implementation for authentication and task management.
+- **Independent verification:** Checked API endpoints using actual requests and verified HTTP responses and MongoDB operations.
+- **Outcome:** Implemented backend APIs for application functionality.
 
-| No. | Activity | What Code0 was asked to do | Independent verification |
-|---|---|---|---|
-| 1 | Project structure review | [Describe the actual request made to Code0] | [Describe how you checked the generated or reviewed structure] |
-| 2 | Backend implementation review | [Describe the actual backend code or functionality reviewed] | [Mention the API or code you tested yourself] |
-| 3 | Authentication/security review | [Describe the actual authentication or security review] | [Mention the JWT, login, registration or authorization tests you performed] |
-| 4 | Task API review | [Describe the actual CRUD, validation or query review] | [Mention the Postman tests you performed] |
-| 5 | Frontend review | [Describe the actual React review, if performed] | [Mention the browser tests you performed] |
+## Activity 3: Authentication and Authorization
 
-Remove any rows for activities that were not performed. Add the actual date and relevant file names where possible.
+- **Task:** Used Code0 to assist with JWT authentication and protected routes.
+- **How Code0 helped:** Assisted with understanding token generation, authentication middleware, and password hashing.
+- **Independent verification:** Tested registration, login, invalid credentials, and protected API access.
+- **Outcome:** Implemented authenticated access to TaskFlow.
 
-## 3. Example Prompts
+## Activity 4: React Frontend Development
 
-Add the actual prompts you used with Code0. Do not present example prompts as completed activities.
+- **Task:** Used Code0 to assist with React components and frontend integration.
+- **How Code0 helped:** Assisted with component development, API integration, and application navigation.
+- **Independent verification:** Tested login, registration, protected routes, and dashboard functionality in the browser.
+- **Outcome:** Connected the React frontend with the Express backend.
 
-## 4. Independent Verification
+## Activity 5: Debugging and Testing
 
-The following checks were performed independently where applicable:
+- **Task:** Used Code0 to assist with identifying and resolving application issues.
+- **How Code0 helped:** Assisted in investigating errors and reviewing implementation logic.
+- **Independent verification:** Repeated the affected workflows and checked API responses and application behaviour.
+- **Outcome:** Improved application reliability and verified the major workflows.
 
-- Started the backend and frontend locally.
-- Tested user registration and login.
-- Checked protected routes.
-- Tested task creation, retrieval, updating and deletion.
-- Checked task search and filtering.
-- Verified user-specific task access.
-- Reviewed application behavior in the browser.
+## Conclusion
 
-Mark each check as passed only if you personally performed it.
-
-## 5. Critical Evaluation
-
-For every significant Code0 suggestion, record:
-
-- What Code0 suggested.
-- Whether the suggestion was accepted, modified or rejected.
-- Why that decision was made.
-- How the resulting implementation was verified.
-
-## 6. Reflection
-
-Code0 was used as a development assistant rather than as a replacement for understanding or testing the application.
-
-The project implementation and its behavior were reviewed independently so that the developer could understand the architecture, explain important code decisions and verify the application's functionality.
+Code0 was used as a development assistant, not as a replacement for understanding or verification. I reviewed the implementation, tested the application, and verified the major functionality independently.

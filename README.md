@@ -4,7 +4,6 @@ TaskFlow is a full-stack task management application built using the MERN stack.
 
 ## Demo
 
-- **Live Application:** 
 - **GitHub Repository: https://github.com/Sanjay-Kumar-Das/TaskFlow**
 
 ## Features
@@ -146,7 +145,7 @@ Authorization: Bearer <JWT_TOKEN>
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TaskFlow.git
+git clone https://github.com/Sanjay-Kumar-Das/TaskFlow.git
 cd TaskFlow
 ```
 
@@ -206,16 +205,15 @@ Open the frontend URL in your browser.
 
 ## Screenshots
 
-Add actual application screenshots to the `screenshots/` directory.
 
 | Screenshot | File |
 |---|---|
-| Login page | `screenshots/login.png` |
-| Registration page | `screenshots/register.png` |
-| Task dashboard | `screenshots/dashboard.png` |
-| Create task form | `screenshots/create-task.png` |
-| Edit task | `screenshots/edit-task.png` |
-| Search and filters | `screenshots/search-filter.png` |
+| Login page | `screenshots/Login page.png` |
+| Registration page | `screenshots/Register page.png` |
+| Task dashboard | `screenshots/Home page.png` |
+| Create task form | `screenshots/Create new task.png` |
+| Edit task | `screenshots/Edit task.png` |
+| Search and filters | `screenshots/Filter task.png` |
 
 Example:
 
@@ -225,18 +223,17 @@ Example:
 
 ## Testing
 
-Test the following scenarios before submission:
-
-- User registration and login.
-- Invalid login credentials.
-- Accessing protected endpoints without a token.
-- Creating, viewing, updating and deleting tasks.
-- Task search, filtering and pagination.
-- Invalid task input.
-- Accessing another user's task.
-- Session restoration and logout.
-
-Only report tests as passed when you have actually executed them.
+| Test Case | Expected Result | Actual Result |
+|---|---|---|
+| User registration | Account created | Passed |
+| User login | JWT token generated | Passed |
+| Invalid login | Authentication rejected | Passed |
+| Create task | Task saved in MongoDB | Passed |
+| Update task | Task updated | Passed |
+| Delete task | Task removed | Passed |
+| Search tasks | Matching tasks displayed | Passed |
+| Filter by status | Filtered tasks displayed | Passed |
+| Protected routes | Unauthorized access rejected | Passed |
 
 ## Code0 Usage
 
